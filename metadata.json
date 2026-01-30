@@ -1,0 +1,5 @@
+{
+  "name": "Copy of CollabCanvas - Real-Time Shared Drawing",
+  "description": "A sophisticated multi-user drawing application featuring global undo/redo, real-time stroke synchronization, and ghost cursors using the raw HTML5 Canvas API.",
+  "requestFramePermissions": []
+}
